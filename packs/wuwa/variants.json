@@ -26,6 +26,20 @@
     }
   },
   {
+    "internalName": "Anna",
+    "displayName": "Anna",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "Anna",
+    "image": "images/Anna.webp",
+    "attributes": {
+      "element": "fusion",
+      "weaponClass": "rectifier",
+      "rarity": 5
+    },
+    "hashesPending": true
+  },
+  {
     "internalName": "Augusta",
     "displayName": "Augusta",
     "baseCharacterId": null,
@@ -429,6 +443,20 @@
       "weaponClass": "gauntlets",
       "rarity": 5
     }
+  },
+  {
+    "internalName": "Lucielle",
+    "displayName": "Lucielle",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "Lucielle",
+    "image": "images/Lucielle.webp",
+    "attributes": {
+      "element": "spectro",
+      "weaponClass": "pistols",
+      "rarity": 5
+    },
+    "hashesPending": true
   },
   {
     "internalName": "Lucilla",

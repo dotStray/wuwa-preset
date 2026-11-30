@@ -7,6 +7,10 @@
     "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_53_UI.webp",
     "sha256": "e81d5db149c216ceee16779a8549c14bc69b83edcd8eb223a3da14154e18f91e"
   },
+  "Anna": {
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_78_UI.webp",
+    "sha256": "313a3f375dcaa0c091790848ec5466484e17e5a3f581c5e05a712c6490a623b9"
+  },
   "Augusta": {
     "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_51_UI.webp",
     "sha256": "c4f5e1ceba25d71f7920accf11958e6d9db2fb4cfcc989bc14e572d632ed76bf"
@@ -135,6 +139,10 @@
   "Lingyang": {
     "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_14_UI.webp",
     "sha256": "c05a5ff8272a4cbb3b3dbad9826d51188fa19e559c3f3f74b88b8a72d5496c28"
+  },
+  "Lucielle": {
+    "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_79_UI.webp",
+    "sha256": "5e5af20fdf7fc6a889f53ea4f3e24aa18d2ec9b7aa1399ae9b3873bed8e8d516"
   },
   "Lucilla": {
     "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_66_UI.webp",

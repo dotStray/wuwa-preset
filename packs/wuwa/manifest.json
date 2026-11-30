@@ -1,21 +1,21 @@
 {
   "packSchemaVersion": 1,
   "gameId": "wuwa",
-  "packVersion": "2026.11.16",
-  "generatedAt": "2026-11-16T00:00:00Z",
+  "packVersion": "2026.11.30",
+  "generatedAt": "2026-11-30T00:00:00Z",
   "builder": "packbuilder 0.1.0",
   "authoredBy": "official",
   "minAppVersion": "0.1.0",
   "counts": {
-    "variants": 70,
+    "variants": 72,
     "skins": 11,
-    "images": 70
+    "images": 72
   },
   "sources": [
     {
       "kind": "hashes",
       "url": "https://github.com/Moonholder/Wuwa_Mod_Fixer",
-      "commit": "9ec06cf58a1c30c809096b3d8e6fdc49d59f6b85",
+      "commit": "d4730d05460dd394635607cf07889c8081d8c0ab",
       "license": "GPL-3.0"
     },
     {

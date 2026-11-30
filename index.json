@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-16T00:00:00Z",
+  "updatedAt": "2026-11-30T00:00:00Z",
   "packs": [
     {
       "gameId": "wuwa",
@@ -8,6 +8,15 @@
       "shortName": "WuWa",
       "importer": "WWMI",
       "versions": [
+        {
+          "packVersion": "2026.11.30",
+          "packSchemaVersion": 1,
+          "minAppVersion": "0.1.0",
+          "url": "https://github.com/dotStray/wuwa-preset/releases/download/2026.11.30/wuwa-2026.11.30.zip",
+          "sha256": "e60f1fa0d141726e9b15ed309c48c1b4ceab5d3e795d1e734e79d9bef9f69da0",
+          "sizeBytes": 2401742,
+          "changelog": "61 characters and 11 skins, 6 still waiting for hashes."
+        },
         {
           "packVersion": "2026.11.16",
           "packSchemaVersion": 1,

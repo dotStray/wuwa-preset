@@ -2587,6 +2587,14 @@
       "variant": "Baizhi",
       "component": "",
       "kind": "texture",
+      "hash": "8b2ad7cd",
+      "textureKind": "NormalMap",
+      "slot": 3
+    },
+    {
+      "variant": "Baizhi",
+      "component": "",
+      "kind": "texture",
       "hash": "584a35b7",
       "textureKind": "NormalMap",
       "slot": 3
@@ -2669,6 +2677,14 @@
       "kind": "texture",
       "hash": "e6d4c134",
       "textureKind": "LightMap",
+      "slot": 4
+    },
+    {
+      "variant": "Baizhi",
+      "component": "",
+      "kind": "texture",
+      "hash": "5d35ec4b",
+      "textureKind": "NormalMap",
       "slot": 4
     },
     {
@@ -27625,7 +27641,7 @@
       "variant": "RoverFemalePerpetual",
       "component": "",
       "kind": "ib",
-      "hash": "aa9d9edb"
+      "hash": "5ad6ac5d"
     },
     {
       "variant": "RoverFemalePerpetual",
@@ -27637,7 +27653,7 @@
       "variant": "RoverFemalePerpetual",
       "component": "",
       "kind": "ib",
-      "hash": "82ed6a64"
+      "hash": "aa9d9edb"
     },
     {
       "variant": "RoverFemalePerpetual",
@@ -27649,13 +27665,19 @@
       "variant": "RoverFemalePerpetual",
       "component": "",
       "kind": "ib",
-      "hash": "02ff8fd2"
+      "hash": "82ed6a64"
     },
     {
       "variant": "RoverFemalePerpetual",
       "component": "",
       "kind": "ib",
       "hash": "c2dc3697"
+    },
+    {
+      "variant": "RoverFemalePerpetual",
+      "component": "",
+      "kind": "ib",
+      "hash": "02ff8fd2"
     },
     {
       "variant": "RoverFemalePerpetual",
@@ -28157,7 +28179,7 @@
       "variant": "RoverMale",
       "component": "",
       "kind": "ib",
-      "hash": "52c1090e"
+      "hash": "3b64306a"
     },
     {
       "variant": "RoverMale",
@@ -28206,6 +28228,12 @@
       "component": "",
       "kind": "ib",
       "hash": "b8b24b6c"
+    },
+    {
+      "variant": "RoverMale",
+      "component": "",
+      "kind": "ib",
+      "hash": "52c1090e"
     },
     {
       "variant": "RoverMale",
@@ -28647,13 +28675,19 @@
       "variant": "RoverMalePerpetual",
       "component": "",
       "kind": "ib",
-      "hash": "c698c02f"
+      "hash": "c8bde3d3"
     },
     {
       "variant": "RoverMalePerpetual",
       "component": "",
       "kind": "ib",
       "hash": "f1f5aa2a"
+    },
+    {
+      "variant": "RoverMalePerpetual",
+      "component": "",
+      "kind": "ib",
+      "hash": "c698c02f"
     },
     {
       "variant": "RoverMalePerpetual",
