@@ -1,8 +1,8 @@
 {
   "packSchemaVersion": 1,
   "gameId": "wuwa",
-  "packVersion": "2026.11.30",
-  "generatedAt": "2026-11-30T00:00:00Z",
+  "packVersion": "2026.12.29",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "builder": "packbuilder 0.1.0",
   "authoredBy": "official",
   "minAppVersion": "0.1.0",
@@ -15,7 +15,7 @@
     {
       "kind": "hashes",
       "url": "https://github.com/Moonholder/Wuwa_Mod_Fixer",
-      "commit": "d4730d05460dd394635607cf07889c8081d8c0ab",
+      "commit": "14b94a549d62ea2955a913882c6e315cf79a0ecf",
       "license": "GPL-3.0"
     },
     {

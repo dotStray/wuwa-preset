@@ -1,7 +1,8 @@
 # wuwa: what the character list has that the pack does not
 
-29 entries in the character list are not in the pack. Nothing the list has is left out without being named here. To add one anyway, give it a name in "join" in `overrides/wuwa.json`, keyed by the entry below.
+30 entries in the character list are not in the pack. Nothing the list has is left out without being named here. To add one anyway, give it a name in "join" in `overrides/wuwa.json`, keyed by the entry below.
 
+- `hashes:EverbrightPolestar` **EverbrightPolestar** — no character or outfit on the character list has this name.
 - `hashes:Abby` **Abby** — overrides "exclude" leaves it out.
 - `hashes:Abyss_Surges` **Abyss_Surges** — overrides "exclude" leaves it out.
 - `hashes:Ages_of_Harvest` **Ages_of_Harvest** — overrides "exclude" leaves it out.

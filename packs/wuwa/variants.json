@@ -323,8 +323,7 @@
       "element": "glacio",
       "weaponClass": "sword",
       "rarity": 5
-    },
-    "hashesPending": true
+    }
   },
   {
     "internalName": "Hsin",
@@ -428,8 +427,7 @@
       "element": "spectro",
       "weaponClass": "pistols",
       "rarity": 5
-    },
-    "hashesPending": true
+    }
   },
   {
     "internalName": "Lingyang",
@@ -573,8 +571,7 @@
       "element": "fusion",
       "weaponClass": "broadblade",
       "rarity": 5
-    },
-    "hashesPending": true
+    }
   },
   {
     "internalName": "Mortefi",
@@ -815,8 +812,7 @@
       "element": "electro",
       "weaponClass": "sword",
       "rarity": 5
-    },
-    "hashesPending": true
+    }
   },
   {
     "internalName": "Taoqi",
